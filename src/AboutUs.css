@@ -1,0 +1,45 @@
+.about-us-container {
+  width: 100%;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 24px 28px;
+  text-align: left;
+  background-color: rgba(16, 40, 24, 0.72);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+
+.about-us-description {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #b7e4c7;
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+.about-us-content {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #f1f8f4;
+  margin-bottom: 14px;
+}
+
+.about-us-content:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .about-us-container {
+    padding: 18px 20px;
+  }
+
+  .about-us-description {
+    font-size: 1.1rem;
+  }
+
+  .about-us-content {
+    font-size: 0.95rem;
+  }
+}

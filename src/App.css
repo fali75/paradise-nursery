@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app-container {
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: clip;
+  font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+}
+
+.landing-page {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.background-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(
+      rgba(10, 28, 16, 0.58),
+      rgba(10, 28, 16, 0.68)
+    ),
+    url('./assets/nursery-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 0;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+}
+
+.landing_content {
+  flex: 1;
+  max-width: 460px;
+  color: #ffffff;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.landing_content h1 {
+  font-size: 3.4rem;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
+}
+
+.divider {
+  width: 72px;
+  height: 4px;
+  border-radius: 999px;
+  background-color: #52b788;
+}
+
+.landing_content p {
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #d8f3dc;
+}
+
+.get-started-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 32px;
+  margin-top: 8px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #2d6a4f;
+  border: 2px solid #52b788;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.get-started-button:hover {
+  background-color: #40916c;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.36);
+}
+
+.get-started-button:active {
+  transform: translateY(0);
+}
+
+.aboutus_container {
+  flex: 1.15;
+  display: flex;
+  justify-content: center;
+}
+
+.product-list-container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f4f7f5;
+  transition: opacity 0.3s ease;
+}
+
+@media (max-width: 900px) {
+  .content {
+    flex-direction: column;
+    text-align: center;
+    padding: 36px 20px;
+    gap: 28px;
+  }
+
+  .landing_content {
+    align-items: center;
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .landing_content h1 {
+    font-size: 2.5rem;
+  }
+}
